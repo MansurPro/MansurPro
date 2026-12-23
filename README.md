@@ -28,20 +28,20 @@ and I build the systems and evaluations that check it.
 - **LLM &amp; agent security** — how models and the agents built on them are attacked and defended
 - **Privacy in ML** — what private and collaborative training actually protect, and for whom
 - **Alignment &amp; training dynamics** — how behavior forms during training and fine-tuning
+- **Interpretability &amp; provenance** — reading what a model computes, and watermarking what it outputs
 - **Safety evaluation** — building the evaluations that decide whether a model is safe to ship
 - **At scale** — experiments on open-weight models and tool-using agents on GPU clusters (Slurm, vLLM, DeepSpeed), reported with preregistered, held-out evaluation
-
-Manuscripts submitted and in preparation at top ML and security venues.
 
 </td>
 <td>
 
-- **Agents &amp; RAG** — LangGraph workflows, tool calling, MCP, grounded retrieval
+- **Agents &amp; RAG** — LangGraph supervisor/worker systems, tool calling, MCP, grounded retrieval
+- **Agentic engineering** — Claude Code, Codex, and reusable agent skills in the daily workflow
 - **Computer vision &amp; serving** — YOLO and ViT-Pose inference, GPU model serving, prototype to deployment
 - **Backend &amp; real-time** — Django, FastAPI, WebSocket video streaming, Postgres, MongoDB, Redis
 - **Frontend** — React, Next.js, TypeScript, Tailwind
 - **Cloud &amp; DevOps** — Docker on NVIDIA GPU servers; GCP, Azure, AWS; GitHub Actions CI/CD
-- **Systems** — Linux, C/C++, Rust
+- **Systems** — Rust, Linux internals (namespaces, cgroups, overlayfs), C/C++
 
 </td>
 </tr>
@@ -55,7 +55,7 @@ Manuscripts submitted and in preparation at top ML and security venues.
 
 ## Research areas
 
-22 areas in 4 groups — how models learn, how to keep them secure and in bounds, what they are made of,
+24 areas in 4 groups — how models learn, how to keep them secure and in bounds, what they are made of,
 and what happens once they act as agents.
 
 **Training &amp; learning dynamics** — How models learn, and what data, training, and fine-tuning do to their behavior.
@@ -64,6 +64,7 @@ and what happens once they act as agents.
   <img src="https://img.shields.io/badge/RLHF-a78bfa?style=flat-square" alt="RLHF">
   <img src="https://img.shields.io/badge/FINE--TUNING-a78bfa?style=flat-square" alt="FINE-TUNING">
   <img src="https://img.shields.io/badge/LEARNING%20DYNAMICS-a78bfa?style=flat-square" alt="LEARNING DYNAMICS">
+  <img src="https://img.shields.io/badge/INTERPRETABILITY-a78bfa?style=flat-square" alt="INTERPRETABILITY">
   <img src="https://img.shields.io/badge/TOKENIZATION-a78bfa?style=flat-square" alt="TOKENIZATION">
 </p>
 
@@ -76,6 +77,7 @@ and what happens once they act as agents.
   <img src="https://img.shields.io/badge/GUARDRAILS-818cf8?style=flat-square" alt="GUARDRAILS">
   <img src="https://img.shields.io/badge/SAFETY%20EVALUATION-818cf8?style=flat-square" alt="SAFETY EVALUATION">
   <img src="https://img.shields.io/badge/PRIVACY%20%26%20DATA%20GOVERNANCE-818cf8?style=flat-square" alt="PRIVACY &amp; DATA GOVERNANCE">
+  <img src="https://img.shields.io/badge/WATERMARKING-818cf8?style=flat-square" alt="WATERMARKING">
   <img src="https://img.shields.io/badge/FEDERATED%20LEARNING-818cf8?style=flat-square" alt="FEDERATED LEARNING">
   <img src="https://img.shields.io/badge/ROBUSTNESS-818cf8?style=flat-square" alt="ROBUSTNESS">
 </p>
@@ -102,6 +104,22 @@ and what happens once they act as agents.
 
 Each area has context on **[mansurpro.netlify.app/research](https://mansurpro.netlify.app/research)**. Papers will be listed there as they become citable.
 
+## Open-source contributions
+
+**23 merged pull requests into 8 projects I don't own** (as of December 2026), mostly in LLM interpretability,
+watermarking, and agent security. [See the live list →](https://github.com/search?q=author%3AMansurPro+is%3Apr+is%3Amerged+-user%3AMansurPro&type=pullrequests)
+
+| Project | Area | Merged | What I fixed |
+|---|---|:-:|---|
+| **[TransformerLensOrg/TransformerLens](https://github.com/TransformerLensOrg/TransformerLens)** | Mechanistic interpretability | [5](https://github.com/TransformerLensOrg/TransformerLens/pulls?q=is%3Apr+is%3Amerged+author%3AMansurPro) | Padding, steering-hook scaling, attention refactoring, config-override and evaluation fixes |
+| **[cisco-ai-defense/mcp-scanner](https://github.com/cisco-ai-defense/mcp-scanner)** | MCP / agent security | [4](https://github.com/cisco-ai-defense/mcp-scanner/pulls?q=is%3Apr+is%3Amerged+author%3AMansurPro) | Detection rules that could never match, plus payloads hidden in prompts and HTML |
+| **[facebookresearch/audioseal](https://github.com/facebookresearch/audioseal)** | Audio watermarking | [3](https://github.com/facebookresearch/audioseal/pulls?q=is%3Apr+is%3Amerged+author%3AMansurPro) | Message validation and checkpoint-conversion corruption |
+| **[THU-BPM/MarkLLM](https://github.com/THU-BPM/MarkLLM)** | LLM watermarking | [3](https://github.com/THU-BPM/MarkLLM/pulls?q=is%3Apr+is%3Amerged+author%3AMansurPro) | Wrong detection threshold, threshold search and diversity scoring |
+| **[arcee-ai/mergekit](https://github.com/arcee-ai/mergekit)** | Model merging | [3](https://github.com/arcee-ai/mergekit/pulls?q=is%3Apr+is%3Amerged+author%3AMansurPro) | Tokenizer, legacy-checkpoint and merge-method crashes |
+| **[EleutherAI/delphi](https://github.com/EleutherAI/delphi)** | Automated interpretability | [2](https://github.com/EleutherAI/delphi/pulls?q=is%3Apr+is%3Amerged+author%3AMansurPro) | Activation-window centering and hard-negative sampling |
+| **[pgsty/silo](https://github.com/pgsty/silo)** | S3-compatible storage | [2](https://github.com/pgsty/silo/pulls?q=is%3Apr+is%3Amerged+author%3AMansurPro) | S3 conformance for conditional copy and version listing |
+| **[mlc-ai/web-llm](https://github.com/mlc-ai/web-llm)** | In-browser LLM inference | [1](https://github.com/mlc-ai/web-llm/pulls?q=is%3Apr+is%3Amerged+author%3AMansurPro) | Literal prompt insertion in conversation templates |
+
 ## Selected work
 
 <details open>
@@ -124,17 +142,19 @@ Each area has context on **[mansurpro.netlify.app/research](https://mansurpro.ne
 | Project | What it does |
 |---|---|
 | **[Retail Intelligence Platform](https://github.com/MansurPro/retail-intelligence-platform)** | Team project: end-to-end Azure analytics — customer lifetime value, churn risk, basket associations — FastAPI over Azure SQL + React dashboard with a SQL-backed cache |
-| **[College Inquiry Chatbot](https://github.com/MansurPro/gcp-college-inquiry-chatbot)** | Cloud-native conversational system on GCP that answers prospective-student questions |
+| **[College Inquiry Chatbot](https://github.com/MansurPro/gcp-college-inquiry-chatbot)** | Student inquiry app on GCP App Engine (FastAPI) with a separately scoped Gemini assistant — grounded answers and guardrails |
+| **[Recommender Systems & Poisoning](https://github.com/MansurPro/recommender-systems)** | SVD/NMF recommenders, data-poisoning attacks on them, and latent-space analysis of what poisoning does |
 | **[Prompt2Clip](https://github.com/MansurPro/Prompt2Clip)** | Cloud GPU pipeline for text-prompt-to-video-clip generation |
 
 </details>
 
-<details>
+<details open>
 <summary><b>Systems &amp; fundamentals</b></summary>
 <br>
 
 | Project | What it does |
 |---|---|
+| **[rustainer](https://github.com/MansurPro/rustainer)** | A Docker alternative written from scratch in Rust — one 6–7 MiB static binary, no daemon, no runc. Own namespaces, cgroups, overlayfs, networking, image builder and registry client; runs Compose files and answers the Docker API. Runs a container in 13 ms vs 78 ms for Docker ([benchmarks](https://github.com/MansurPro/rustainer/blob/main/research/COMPARISON.md)) |
 | **[DigitRecognizer](https://github.com/MansurPro/DigitRecognizer)** | MNIST classifier written from scratch in NumPy — forward pass, backprop, gradient descent, zero frameworks |
 | **[DinoMind Evolution](https://github.com/MansurPro/DinoMindEvolution)** | NEAT neuroevolution learns a timing-critical game with no gradients and no labeled data |
 
@@ -143,6 +163,111 @@ Each area has context on **[mansurpro.netlify.app/research](https://mansurpro.ne
 All case studies at **[mansurpro.netlify.app/projects](https://mansurpro.netlify.app/projects)**.
 
 ## Tech I actually use
+
+<details open>
+<summary><b>Agents & LLM apps</b> &nbsp;<sub>17</sub></summary>
+<br>
+
+<table>
+  <tr>
+    <td width="170"><b>Coding agents</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Claude%20Code-0d1424?style=for-the-badge&logo=claude&logoColor=D97757" alt="Claude Code">
+      <img src="https://img.shields.io/badge/OpenAI%20Codex-0d1424?style=for-the-badge" alt="OpenAI Codex">
+      <img src="https://img.shields.io/badge/GitHub%20Copilot-0d1424?style=for-the-badge&logo=githubcopilot&logoColor=b39dff" alt="GitHub Copilot">
+      <img src="https://img.shields.io/badge/OpenHands-0d1424?style=for-the-badge" alt="OpenHands">
+      <img src="https://img.shields.io/badge/OpenCode-0d1424?style=for-the-badge" alt="OpenCode">
+    </td>
+  </tr>
+  <tr>
+    <td width="170"><b>Frameworks & protocols</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/LangGraph-0d1424?style=for-the-badge&logo=langgraph&logoColor=b39dff" alt="LangGraph">
+      <img src="https://img.shields.io/badge/MCP-0d1424?style=for-the-badge&logo=modelcontextprotocol&logoColor=b39dff" alt="MCP">
+      <img src="https://img.shields.io/badge/Agent%20Skills-0d1424?style=for-the-badge" alt="Agent Skills">
+      <img src="https://img.shields.io/badge/Tool%20calling-0d1424?style=for-the-badge" alt="Tool calling">
+      <img src="https://img.shields.io/badge/Pydantic-0d1424?style=for-the-badge&logo=pydantic&logoColor=E92063" alt="Pydantic">
+      <img src="https://img.shields.io/badge/Tavily-0d1424?style=for-the-badge" alt="Tavily">
+    </td>
+  </tr>
+  <tr>
+    <td width="170"><b>Models & APIs</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/OpenAI%20API-0d1424?style=for-the-badge" alt="OpenAI API">
+      <img src="https://img.shields.io/badge/Gemini%20API-0d1424?style=for-the-badge&logo=googlegemini&logoColor=8E75B2" alt="Gemini API">
+      <img src="https://img.shields.io/badge/Ollama-0d1424?style=for-the-badge&logo=ollama&logoColor=b39dff" alt="Ollama">
+    </td>
+  </tr>
+  <tr>
+    <td width="170"><b>Retrieval</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/RAG-0d1424?style=for-the-badge" alt="RAG">
+      <img src="https://img.shields.io/badge/ChromaDB-0d1424?style=for-the-badge" alt="ChromaDB">
+      <img src="https://img.shields.io/badge/Sentence%20embeddings-0d1424?style=for-the-badge" alt="Sentence embeddings">
+    </td>
+  </tr>
+</table>
+
+</details>
+
+<details open>
+<summary><b>LLM training, serving & safety</b> &nbsp;<sub>25</sub></summary>
+<br>
+
+<table>
+  <tr>
+    <td width="170"><b>Training</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/HF%20Transformers-0d1424?style=for-the-badge&logo=huggingface&logoColor=FFD21E" alt="HF Transformers">
+      <img src="https://img.shields.io/badge/LoRA%20%2F%20PEFT-0d1424?style=for-the-badge" alt="LoRA / PEFT">
+      <img src="https://img.shields.io/badge/RLHF-0d1424?style=for-the-badge" alt="RLHF">
+      <img src="https://img.shields.io/badge/PPO-0d1424?style=for-the-badge" alt="PPO">
+      <img src="https://img.shields.io/badge/DPO-0d1424?style=for-the-badge" alt="DPO">
+      <img src="https://img.shields.io/badge/DeepSpeed-0d1424?style=for-the-badge" alt="DeepSpeed">
+    </td>
+  </tr>
+  <tr>
+    <td width="170"><b>Serving & compute</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/vLLM-0d1424?style=for-the-badge&logo=vllm&logoColor=b39dff" alt="vLLM">
+      <img src="https://img.shields.io/badge/NVIDIA%20GPUs-0d1424?style=for-the-badge&logo=nvidia&logoColor=76B900" alt="NVIDIA GPUs">
+      <img src="https://img.shields.io/badge/Slurm-0d1424?style=for-the-badge" alt="Slurm">
+      <img src="https://img.shields.io/badge/Apptainer-0d1424?style=for-the-badge" alt="Apptainer">
+      <img src="https://img.shields.io/badge/Modal-0d1424?style=for-the-badge&logo=modal&logoColor=7FEE64" alt="Modal">
+      <img src="https://img.shields.io/badge/ONNX-0d1424?style=for-the-badge&logo=onnx&logoColor=b39dff" alt="ONNX">
+    </td>
+  </tr>
+  <tr>
+    <td width="170"><b>Safety & privacy</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Red--teaming-0d1424?style=for-the-badge" alt="Red-teaming">
+      <img src="https://img.shields.io/badge/Agent%20evaluation-0d1424?style=for-the-badge" alt="Agent evaluation">
+      <img src="https://img.shields.io/badge/Opacus-0d1424?style=for-the-badge" alt="Opacus">
+      <img src="https://img.shields.io/badge/Flower-0d1424?style=for-the-badge" alt="Flower">
+    </td>
+  </tr>
+  <tr>
+    <td width="170"><b>Vision</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/YOLO-0d1424?style=for-the-badge" alt="YOLO">
+      <img src="https://img.shields.io/badge/ViT--Pose-0d1424?style=for-the-badge" alt="ViT-Pose">
+      <img src="https://img.shields.io/badge/Diffusers-0d1424?style=for-the-badge&logo=huggingface&logoColor=FFD21E" alt="Diffusers">
+    </td>
+  </tr>
+  <tr>
+    <td width="170"><b>Data</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/NumPy-0d1424?style=for-the-badge&logo=numpy&logoColor=4DABCF" alt="NumPy">
+      <img src="https://img.shields.io/badge/Spark-0d1424?style=for-the-badge&logo=apachespark&logoColor=E25A1C" alt="Spark">
+      <img src="https://img.shields.io/badge/Databricks-0d1424?style=for-the-badge&logo=databricks&logoColor=FF3621" alt="Databricks">
+      <img src="https://img.shields.io/badge/Snowflake-0d1424?style=for-the-badge&logo=snowflake&logoColor=29B5E8" alt="Snowflake">
+      <img src="https://img.shields.io/badge/Streamlit-0d1424?style=for-the-badge&logo=streamlit&logoColor=FF4B4B" alt="Streamlit">
+      <img src="https://img.shields.io/badge/Jupyter-0d1424?style=for-the-badge&logo=jupyter&logoColor=F37626" alt="Jupyter">
+    </td>
+  </tr>
+</table>
+
+</details>
 
 <details open>
 <summary><b>Languages & core</b> &nbsp;<sub>14</sub></summary>
@@ -172,7 +297,7 @@ All case studies at **[mansurpro.netlify.app/projects](https://mansurpro.netlify
 </details>
 
 <details open>
-<summary><b>AI / ML / data</b> &nbsp;<sub>5</sub></summary>
+<summary><b>ML frameworks</b> &nbsp;<sub>5</sub></summary>
 <br>
 
 <table>
@@ -208,7 +333,7 @@ All case studies at **[mansurpro.netlify.app/projects](https://mansurpro.netlify
 </details>
 
 <details>
-<summary><b>Frontend</b> &nbsp;<sub>14</sub></summary>
+<summary><b>Frontend & desktop</b> &nbsp;<sub>17</sub></summary>
 <br>
 
 <table>
@@ -229,6 +354,15 @@ All case studies at **[mansurpro.netlify.app/projects](https://mansurpro.netlify
     <td align="center" width="110"><img src="https://skillicons.dev/icons?i=svg" width="42" height="42" alt="SVG"><br><sub><b>SVG</b></sub></td>
     <td align="center" width="110"><img src="https://skillicons.dev/icons?i=vite" width="42" height="42" alt="Vite"><br><sub><b>Vite</b></sub></td>
     <td align="center" width="110"><img src="https://skillicons.dev/icons?i=webpack" width="42" height="42" alt="Webpack"><br><sub><b>Webpack</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=svelte" width="42" height="42" alt="Svelte"><br><sub><b>Svelte</b></sub></td>
+    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=tauri" width="42" height="42" alt="Tauri"><br><sub><b>Tauri</b></sub></td>
+    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=vitest" width="42" height="42" alt="Vitest"><br><sub><b>Vitest</b></sub></td>
+    <td width="110"></td>
+    <td width="110"></td>
+    <td width="110"></td>
+    <td width="110"></td>
   </tr>
 </table>
 
