@@ -1,11 +1,11 @@
-<a href="https://mansurpro.netlify.app"><img src="assets/hero.svg" alt="Mansurbek Satarov — AI Researcher, AI/ML Engineer, Full-Stack Engineer and Team Lead. The stack I work across: interfaces, services and APIs, agents and RAG, models and training, systems and infrastructure." width="100%"></a>
+<a href="https://mansurpro.github.io"><img src="assets/hero.svg" alt="Mansurbek Satarov — AI Researcher, AI/ML Engineer, Full-Stack Engineer and Team Lead. The stack I work across: interfaces, services and APIs, agents and RAG, models and training, systems and infrastructure." width="100%"></a>
 
 <img src="assets/tagline.svg" alt="studying when AI systems can be trusted">
 
 <p align="left">
-  <a href="https://mansurpro.netlify.app"><img src="assets/btn-website.svg" alt="Website"></a>
-  <a href="https://mansurpro.netlify.app/projects"><img src="assets/btn-projects.svg" alt="Projects"></a>
-  <a href="https://mansurpro.netlify.app/research"><img src="assets/btn-research.svg" alt="Research"></a>
+  <a href="https://mansurpro.github.io"><img src="assets/btn-website.svg" alt="Website"></a>
+  <a href="https://mansurpro.github.io/projects"><img src="assets/btn-projects.svg" alt="Projects"></a>
+  <a href="https://mansurpro.github.io/research"><img src="assets/btn-research.svg" alt="Research"></a>
   <a href="mailto:sataromk@mail.uc.edu"><img src="assets/btn-contact.svg" alt="Contact"></a>
 </p>
 
@@ -102,11 +102,11 @@ and what happens once they act as agents.
   <img src="https://img.shields.io/badge/MODEL%20DEPLOYMENT-7dd3fc?style=flat-square" alt="MODEL DEPLOYMENT">
 </p>
 
-Each area has context on **[mansurpro.netlify.app/research](https://mansurpro.netlify.app/research)**. Papers will be listed there as they become citable.
+Each area has context on **[mansurpro.github.io/research](https://mansurpro.github.io/research)**. Papers will be listed there as they become citable.
 
 ## Open-source contributions
 
-**23 merged pull requests into 8 projects I don't own** (as of December 2026), mostly in LLM interpretability,
+**24 merged pull requests into 9 projects I don't own** (as of December 2026), mostly in LLM interpretability,
 watermarking, and agent security. [See the live list →](https://github.com/search?q=author%3AMansurPro+is%3Apr+is%3Amerged+-user%3AMansurPro&type=pullrequests)
 
 | Project | Area | Merged | What I fixed |
@@ -118,6 +118,7 @@ watermarking, and agent security. [See the live list →](https://github.com/sea
 | **[arcee-ai/mergekit](https://github.com/arcee-ai/mergekit)** | Model merging | [3](https://github.com/arcee-ai/mergekit/pulls?q=is%3Apr+is%3Amerged+author%3AMansurPro) | Tokenizer, legacy-checkpoint and merge-method crashes |
 | **[EleutherAI/delphi](https://github.com/EleutherAI/delphi)** | Automated interpretability | [2](https://github.com/EleutherAI/delphi/pulls?q=is%3Apr+is%3Amerged+author%3AMansurPro) | Activation-window centering and hard-negative sampling |
 | **[pgsty/silo](https://github.com/pgsty/silo)** | S3-compatible storage | [2](https://github.com/pgsty/silo/pulls?q=is%3Apr+is%3Amerged+author%3AMansurPro) | S3 conformance for conditional copy and version listing |
+| **[OpenBMB/UltraEval-Audio](https://github.com/OpenBMB/UltraEval-Audio)** | Audio-model evaluation | [1](https://github.com/OpenBMB/UltraEval-Audio/pulls?q=is%3Apr+is%3Amerged+author%3AMansurPro) | Judge replies that the VoiceBench evaluator could not parse |
 | **[mlc-ai/web-llm](https://github.com/mlc-ai/web-llm)** | In-browser LLM inference | [1](https://github.com/mlc-ai/web-llm/pulls?q=is%3Apr+is%3Amerged+author%3AMansurPro) | Literal prompt insertion in conversation templates |
 
 ## Selected work
@@ -155,12 +156,13 @@ watermarking, and agent security. [See the live list →](https://github.com/sea
 | Project | What it does |
 |---|---|
 | **[rustainer](https://github.com/MansurPro/rustainer)** | A Docker alternative written from scratch in Rust — one 6–7 MiB static binary, no daemon, no runc. Own namespaces, cgroups, overlayfs, networking, image builder and registry client; runs Compose files and answers the Docker API. Runs a container in 13 ms vs 78 ms for Docker ([benchmarks](https://github.com/MansurPro/rustainer/blob/main/research/COMPARISON.md)) |
+| **[toaspire](https://github.com/MansurPro/toaspire)** | 77 original browser exhibits — games, instruments and working machines — in three.js, WebGL and WebGPU, drawn and scored in code with no build step. [Walk in](https://mansurpro.github.io/toaspire/) |
 | **[DigitRecognizer](https://github.com/MansurPro/DigitRecognizer)** | MNIST classifier written from scratch in NumPy — forward pass, backprop, gradient descent, zero frameworks |
 | **[DinoMind Evolution](https://github.com/MansurPro/DinoMindEvolution)** | NEAT neuroevolution learns a timing-critical game with no gradients and no labeled data |
 
 </details>
 
-All case studies at **[mansurpro.netlify.app/projects](https://mansurpro.netlify.app/projects)**.
+All case studies at **[mansurpro.github.io/projects](https://mansurpro.github.io/projects)**.
 
 ## Tech I actually use
 
@@ -474,7 +476,7 @@ All case studies at **[mansurpro.netlify.app/projects](https://mansurpro.netlify
   <em>Open to Research Scientist / Research Engineer roles and internships, ML &amp; agent engineering roles, and collaborations.</em><br>
   <a href="mailto:sataromk@mail.uc.edu">sataromk@mail.uc.edu</a> ·
   <a href="https://www.linkedin.com/in/mansurbek/">LinkedIn</a> ·
-  <a href="https://mansurpro.netlify.app">mansurpro.netlify.app</a>
+  <a href="https://mansurpro.github.io">mansurpro.github.io</a>
 </p>
 
 ![Hits](https://komarev.com/ghpvc/?username=MansurPro&style=for-the-badge&color=brightgreen)
